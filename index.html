@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Decentralized Secure Notes</title>
+    <script src="https://unpkg.com/@polkadot/api@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+
+<body>
+    <h2>Decentralized Secure Notes (Polkadot Web3)</h2>
+
+    <h3>Create / Save Note</h3>
+    <textarea id="noteInput" placeholder="Write your note here..." rows="5" cols="50"></textarea><br><br>
+    <input id="aesKey" placeholder="Enter AES key">
+    <input id="noteId" placeholder="Note ID (number)">
+    <button onclick="saveNote()">Save Note</button>
+
+    <h3>Read Note</h3>
+    <input id="readId" placeholder="Note ID to read">
+    <input id="readKey" placeholder="AES key to decrypt">
+    <button onclick="readNote()">Read</button>
+
+    <p><b>Result:</b></p>
+    <pre id="result"></pre>
+
+    <script src="main.js"></script>
+</body>
+</html>
